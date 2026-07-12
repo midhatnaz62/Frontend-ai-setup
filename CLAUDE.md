@@ -14,3 +14,7 @@ This repository is created for the FlyRank Frontend AI Engineering Internship se
 - Use meaningful commit messages.
 - Follow Conventional Commits.
 - Keep documentation updated.
+
+## Additional Guidelines
+
+- Write reusable components.
