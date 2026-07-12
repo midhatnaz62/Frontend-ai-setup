@@ -16,3 +16,9 @@ This project contains the initial development environment setup and configuratio
 ## Author
 
 Midhat Naz
+
+## Future Improvements
+
+- Add React support
+- Improve project structure
+- Enhance documentation
