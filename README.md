@@ -22,3 +22,30 @@ Midhat Naz
 - Add React support
 - Improve project structure
 - Enhance documentation
+
+## Getting Started
+
+### Prerequisites
+
+- Git
+- Node.js (LTS)
+- VS Code
+
+### Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/midhatnaz62/Frontend-ai-setup.git
+cd Frontend-ai-setup
+```
+
+2. Verify your installation:
+
+```bash
+git --version
+node --version
+npm --version
+```
+
+3. Open the project in VS Code.
