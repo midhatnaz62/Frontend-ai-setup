@@ -18,3 +18,9 @@ This repository is created for the FlyRank Frontend AI Engineering Internship se
 ## Additional Guidelines
 
 - Write reusable components.
+
+## Additional Project Rules
+
+- Always separate HTML, CSS, and JavaScript into different files.
+- Validate all form inputs before submission.
+- Use semantic HTML and accessible labels.
