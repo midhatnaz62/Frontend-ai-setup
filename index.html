@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="settings-page">
+    <header class="settings-header">
+      <h1>Settings</h1>
+      <p>Update your account details and preferences.</p>
+    </header>
+
+    <!-- novalidate: we handle validation in JavaScript with inline messages -->
+    <form id="settings-form" class="settings-form" novalidate>
+      <section class="form-section" aria-labelledby="profile-heading">
+        <h2 id="profile-heading">Account</h2>
+
+        <!-- Full Name -->
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            autocomplete="name"
+            placeholder="Jane Doe"
+            aria-describedby="fullName-error"
+            required
+          />
+          <span id="fullName-error" class="error-message" data-for="fullName" role="alert"></span>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            placeholder="jane@example.com"
+            aria-describedby="email-error"
+            required
+          />
+          <span id="email-error" class="error-message" data-for="email" role="alert"></span>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            autocomplete="new-password"
+            placeholder="••••••••"
+            minlength="8"
+            aria-describedby="password-error"
+            required
+          />
+          <span id="password-error" class="error-message" data-for="password" role="alert"></span>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            autocomplete="new-password"
+            placeholder="••••••••"
+            aria-describedby="confirmPassword-error"
+            required
+          />
+          <span id="confirmPassword-error" class="error-message" data-for="confirmPassword" role="alert"></span>
+        </div>
+      </section>
+
+      <!-- Dark Mode Toggle -->
+      <section class="form-section" aria-labelledby="appearance-heading">
+        <h2 id="appearance-heading">Appearance</h2>
+
+        <div class="form-group toggle-group">
+          <label class="toggle" for="darkMode">
+            <input type="checkbox" id="darkMode" name="darkMode" />
+            <span class="toggle-slider" aria-hidden="true"></span>
+            <span class="toggle-label">Dark Mode</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Success / error feedback (not an alert()) -->
+      <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+      <div class="form-actions">
+        <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+        <button type="submit" class="btn btn-primary">Save Changes</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="settings.js"></script>
+</body>
+</html>
