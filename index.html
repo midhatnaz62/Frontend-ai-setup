@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="settings-page">
+    <header class="settings-header">
+      <h1>Settings</h1>
+      <p>Manage your account and preferences.</p>
+    </header>
+
+    <form id="settings-form" class="settings-form" novalidate>
+      <!-- Profile -->
+      <section class="form-section">
+        <h2>Profile</h2>
+
+        <div class="form-group">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Jane Doe" required />
+          <span class="error-message" data-for="fullName"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          <span class="error-message" data-for="email"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="bio">Bio</label>
+          <textarea id="bio" name="bio" rows="3" placeholder="Tell us about yourself"></textarea>
+        </div>
+      </section>
+
+      <!-- Preferences -->
+      <section class="form-section">
+        <h2>Preferences</h2>
+
+        <div class="form-group">
+          <label for="theme">Theme</label>
+          <select id="theme" name="theme">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="system">System</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="language">Language</label>
+          <select id="language" name="language">
+            <option value="en">English</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+          </select>
+        </div>
+
+        <div class="form-group toggle-group">
+          <label class="toggle">
+            <input type="checkbox" id="notifications" name="notifications" />
+            <span class="toggle-slider"></span>
+            <span class="toggle-label">Email notifications</span>
+          </label>
+        </div>
+
+        <div class="form-group toggle-group">
+          <label class="toggle">
+            <input type="checkbox" id="newsletter" name="newsletter" />
+            <span class="toggle-slider"></span>
+            <span class="toggle-label">Subscribe to newsletter</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Security -->
+      <section class="form-section">
+        <h2>Security</h2>
+
+        <div class="form-group">
+          <label for="password">New password</label>
+          <input type="password" id="password" name="password" placeholder="••••••••" minlength="8" />
+          <span class="error-message" data-for="password"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Confirm password</label>
+          <input type="password" id="confirmPassword" name="confirmPassword" placeholder="••••••••" />
+          <span class="error-message" data-for="confirmPassword"></span>
+        </div>
+      </section>
+
+      <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+      <div class="form-actions">
+        <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+        <button type="submit" class="btn btn-primary">Save changes</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="settings.js"></script>
+</body>
+</html>
